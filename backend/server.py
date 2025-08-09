@@ -14,7 +14,6 @@ import aiofiles
 import PyPDF2
 from docx import Document
 import io
-import magic
 from emergentintegrations.llm.chat import LlmChat, UserMessage, FileContentWithMimeType, ChatError
 import asyncio
 
